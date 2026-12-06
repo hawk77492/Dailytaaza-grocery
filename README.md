@@ -1,16 +1,21 @@
-# FreshBasket Grocery App (Demo)
+# DailyTaaza Grocery App
 
-This is a Flutter demo project with Shop, Cart, Rewards and Prime screens.
+A Flutter grocery-shopping prototype inspired by quick-commerce apps. It includes a customer shop, exactly 20 sample products, search and category filters, a cart, cash-on-delivery checkout, order history, and an admin order panel.
 
-## Build APK automatically with GitHub Actions
-1. Upload the contents of this project to the root of your GitHub repository.
-2. Make sure the workflow file is at `.github/workflows/android-apk.yml`.
-3. Open the repository's **Actions** tab.
-4. Select **Build FreshBasket Android APK** and run it, or push a commit to `main`.
-5. When the run completes, open the run and download the `freshbasket-android-apk` artifact.
+## Run
 
-## Important
-- Reward button is a simulation only; it does not show a real ad.
-- Checkout is not connected to payments or a backend.
-- No user login, live inventory, delivery tracking, or server verification is included.
-- This is a prototype, not a production grocery service.
+1. Install Flutter (Dart SDK 3.3 or later).
+2. From the project root, run `flutter pub get`.
+3. Run `flutter run` or build an Android APK with `flutter build apk`.
+
+## App features
+
+- Browse 20 sample grocery products, search, and filter by category.
+- Add/remove quantities in the cart and see the order total.
+- Place a demo cash-on-delivery order with customer name, phone, and address.
+- Open **Admin** from the top-right shield icon, view today's orders (or all-time orders), inspect order details, and accept pending orders.
+- View order status in the customer's **My Orders** tab.
+
+## Prototype limitations
+
+This version keeps orders in app memory only. They are visible to the admin panel on the same running app instance and disappear when the app is closed; they are not sent to another phone. There is no secure admin login, shared cloud database, payment gateway, inventory synchronization, or delivery tracking. A production multi-user service needs a backend (for example Firebase/Supabase) and authenticated admin access; do not treat this demo admin screen as secured.
